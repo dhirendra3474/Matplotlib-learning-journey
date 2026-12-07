@@ -1,28 +1,27 @@
-# Diwali Sales Data Analysis (EDA)
+# Diwali Sales Data Analysis | Exploratory Data Analysis (EDA)
 
 ## Project Overview
-This project focuses on Exploratory Data Analysis (EDA) of Diwali sales data using Python.
 
-The main objective is to clean the dataset, explore sales patterns, identify useful insights, and visualize the results through charts.
+This project involves Exploratory Data Analysis (EDA) of Diwali sales data using Python. The objective is to analyze customer purchasing patterns, identify sales trends, and extract meaningful business insights from the dataset.
 
-## Tools & Libraries Used
+The project includes data cleaning, data manipulation, analysis, and visualization to better understand customer behavior and sales performance.
+
+## Tools & Technologies
 - Python
 - Pandas
 - Matplotlib
 - Jupyter Notebook
 
 ## Dataset
-The dataset contains customer details, product categories, order information, and sales amounts.
+The dataset contains customer demographics, purchasing information, product categories, occupations, and sales amounts.
 
 ## Data Cleaning
 - Removed duplicate records.
 - Handled missing values in the Amount column.
-- Removed empty columns.
-- Checked the dataset for missing values and duplicates.
+- Removed completely empty columns.
+- Verified missing values and duplicate records.
 
 ## Exploratory Data Analysis
-The following analyses were performed:
-
 - Gender-wise Sales Analysis
 - Age Group-wise Sales Analysis
 - State-wise Sales Analysis
@@ -31,22 +30,30 @@ The following analyses were performed:
 - Marital Status-wise Sales Analysis
 - Gender and Marital Status-wise Sales Analysis
 
-## Key Insights
+## Key Business Insights
 - Female customers contributed more to total sales than male customers.
-- The 26–35 age group had the highest sales.
+- Customers in the 26–35 age group generated the highest sales.
 - Uttar Pradesh recorded the highest state-wise sales.
 - IT Sector customers contributed the highest sales among occupations.
-- Food was the highest-selling category by sales amount.
+- Food was the highest-performing product category by sales amount.
 
-## Visualizations
-Created different charts using Matplotlib, including bar charts, pie charts, donut charts, and a dashboard containing four charts.
+## Data Visualization
+Created visualizations using Matplotlib, including:
+- Bar Charts
+- Horizontal Bar Charts
+- Pie Charts
+- Donut Charts
+- Multi-chart Dashboard
 
 ## Project Files
-- `Diwali-sales-data-EDA.ipynb` – Jupyter Notebook containing analysis.
+- `Diwali-sales-data-EDA.ipynb` – Complete EDA notebook.
 - `Diwali_Sales_Raw_Data.csv` – Original dataset.
 - `diwali_sales_cleaned_data.csv` – Cleaned dataset.
 - `Diwali Sales Analysis.pdf` – Analysis report.
-- `Diwali Sales Analysis Dashboard.pdf` – Dashboard report.
+- `Diwali Sales Analysis Dashboard.pdf` – Visualization dashboard.
 
 ## Conclusion
-This project helped me practice data cleaning, data manipulation, exploratory data analysis, and data visualization using Python.
+This project provided practical experience in data cleaning, data manipulation, exploratory data analysis, and data visualization using Python. It helped identify customer purchasing patterns and important sales trends.
+
+## Author
+Aspiring Data Analyst | BCA Student
