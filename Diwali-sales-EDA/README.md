@@ -57,3 +57,7 @@ This project provided practical experience in data cleaning, data manipulation, 
 
 ## Author
 Aspiring Data Analyst | BCA Student
+
+## Dashboard Preview
+
+![Diwali Sales Dashboard](Diwali%20Sales%20Analysis%20Dashboard.png)
